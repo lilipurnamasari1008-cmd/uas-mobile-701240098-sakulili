@@ -50,6 +50,6 @@ Aplikasi pencatatan keuangan pribadi dan target tabungan berbasis Flutter untuk 
 <img src="screenshots/Screenshot%202026-12-29%20092335.png" width="250">
 
 ## Download APK
-
+[Download APK SakuLili v1.0.0](https://github.com/lilipurnamasari1008-cmd/uas-mobile-701240098-sakulili/releases/download/v1.0.0/SakuLili_701240098_v1.0.0.apk)
 ## Video Penjelasan
 
