@@ -1,17 +1,46 @@
-# sakulili
+# SakuLili
 
-A new Flutter project.
+Aplikasi pencatatan keuangan pribadi dan target tabungan berbasis Flutter untuk membantu mahasiswa mengelola uang saku.
 
-## Getting Started
+## Identitas Mahasiswa
+- Nama: Lili Purnama Sari
+- NIM: 701240098
+- Kelas: SI 5D
+- Program Studi: Sistem Informasi
+- Mata Kuliah: Pemrograman Mobile
+- Universitas: UIN Sulthan Thaha Saifuddin Jambi
 
-This project is a starting point for a Flutter application.
+## Fitur Aplikasi
+- Dashboard keuangan
+- Tambah pemasukan dan pengeluaran
+- Edit dan hapus transaksi
+- Riwayat transaksi
+- Target tabungan
+- Laporan dan grafik keuangan
+- Penyimpanan data lokal
 
-A few resources to get you started if this is your first Flutter project:
+## Teknologi
+- Flutter dan Dart
+- SQLite
+- Provider
+- SharedPreferences
+- Material 3
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Cara Menjalankan
+1. Unduh atau clone repositori.
+2. Buka project melalui VS Code.
+3. Jalankan `flutter pub get`.
+4. Jalankan `flutter run`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Pengujian
+- Flutter Analyze: No issues found!
+- Perangkat: OPPO Reno8 T 4G
+- Android: 15
+- Versi aplikasi: 1.0.0
+
+## Screenshot Aplikasi
+
+## Download APK
+
+## Video Penjelasan
+
