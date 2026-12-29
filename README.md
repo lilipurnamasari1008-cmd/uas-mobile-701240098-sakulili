@@ -39,6 +39,15 @@ Aplikasi pencatatan keuangan pribadi dan target tabungan berbasis Flutter untuk 
 - Versi aplikasi: 1.0.0
 
 ## Screenshot Aplikasi
+<img src="screenshots/Screenshot%202026-12-29%20091751.png" width="250">
+
+<img src="screenshots/Screenshot%202026-12-29%20092128.png" width="250">
+
+<img src="screenshots/Screenshot%202026-12-29%20092237.png" width="250">
+
+<img src="screenshots/Screenshot%202026-12-29%20092258.png" width="250">
+
+<img src="screenshots/Screenshot%202026-12-29%20092335.png" width="250">
 
 ## Download APK
 
